@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ali Afshar — Personal Website</title>
+    <meta name="description" content="Personal website, thoughts, interests, and ways to connect.">
+
+    <!-- Google Fonts: Space Grotesk, Inter & JetBrains Mono -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Top Scroll Progress Bar -->
+    <div class="scroll-progress" id="scroll-progress"></div>
+
+    <!-- Floating Pill Navigation -->
+    <nav class="navbar" id="navbar">
+        <a href="#" class="nav-brand">
+            <span class="brand-dot"></span>
+            <span>Ali Afshar<span class="text-accent">.</span></span>
+        </a>
+
+        <div class="nav-links">
+            <a href="#about" class="nav-link">About</a>
+            <a href="#toolbox" class="nav-link">Toolbox</a>
+            <a href="#connect" class="nav-link">Connect</a>
+        </div>
+
+        <button id="theme-toggle" class="icon-btn" aria-label="Toggle color theme" title="Toggle theme">
+            <i class="fa-solid fa-sun"></i>
+        </button>
+    </nav>
+
+    <main class="container">
+        <!-- HERO SECTION -->
+        <section class="hero reveal">
+            <div class="hero-text">
+                <div class="status-pill">
+                    <span class="pulse-dot"></span>
+                    <span>Open to new ideas &amp; collaborations</span>
+                </div>
+
+                <h1 class="hero-title">
+                    Hey, I'm <span class="gradient-text">Ali Afshar</span>.
+                </h1>
+                <p class="hero-subtitle">
+                    <span id="typed-role"></span><span class="cursor">|</span>
+                </p>
+
+                <p class="hero-bio">
+                    I'm a curious mind passionate about technology, clean design, and building meaningful things.
+                    This is my little corner of the internet where I share who I am, what I'm exploring, and how to reach me.
+                </p>
+
+                <div class="hero-actions">
+                    <button class="btn btn-primary" id="copy-email-hero" data-email="mail@ali.afshar.ir">
+                        <i class="fa-regular fa-copy"></i>
+                        <span>Copy Email</span>
+                    </button>
+                    <a href="#about" class="btn btn-ghost">
+                        <span>Explore more</span>
+                        <i class="fa-solid fa-arrow-down"></i>
+                    </a>
+                </div>
+            </div>
+
+            <div class="hero-photo-wrap">
+                <div class="photo-card">
+                    <img src="avatar.jpg" alt="Ali Afshar" class="portrait-img">
+                </div>
+            </div>
+        </section>
+
+        <!-- ABOUT SECTION -->
+        <section id="about" class="about-section">
+            <article class="bento-card about-card reveal">
+                <div class="card-label">
+                    <i class="fa-regular fa-user"></i>
+                    <span>ABOUT ME</span>
+                </div>
+                <h2 class="card-heading">A bit about who I am</h2>
+                <p class="card-text">
+                    I'm a Computer Engineering student at K. N. Toosi University of Technology in Tehran, passionate about software engineering, artificial intelligence, and data-driven technologies. I enjoy understanding how systems work from end to end—from low-level architecture and database design to practical software applications.
+                </p>
+                <p class="card-text">
+                    In practice, I build backend-focused tools, database-driven systems, Telegram bots, and automation projects using Java, Python, and C. Alongside my studies, I work as a freelance software developer and serve as a Teaching Assistant for Fundamentals of Programming, Advanced Programming, and Data Structures—helping students sharpen their problem-solving and coding skills.
+                </p>
+                <p class="card-text">
+                    Outside of screens, I enjoy good coffee, deep conversations, music, and discovering ideas that challenge how I think.
+                </p>
+            </article>
+        </section>
+
+        <!-- TOOLBOX / SKILLS SECTION -->
+        <section id="toolbox" class="section-block reveal">
+            <div class="section-header">
+                <span class="section-kicker">SKILLS &amp; TOOLBOX</span>
+                <h2 class="section-title">Technologies I work with</h2>
+            </div>
+
+            <div class="toolbox-grid">
+                <div class="tool-chip">
+                    <div class="tool-icon"><i class="fa-brands fa-python"></i></div>
+                    <span>Python</span>
+                </div>
+                <div class="tool-chip">
+                    <div class="tool-icon"><i class="fa-brands fa-java"></i></div>
+                    <span>Java</span>
+                </div>
+                <div class="tool-chip">
+                    <div class="tool-icon"><i class="fa-solid fa-c"></i></div>
+                    <span>C</span>
+                </div>
+                <div class="tool-chip">
+                    <div class="tool-icon"><i class="fa-brands fa-git-alt"></i></div>
+                    <span>Git</span>
+                </div>
+                <div class="tool-chip">
+                    <div class="tool-icon"><i class="fa-brands fa-telegram"></i></div>
+                    <span>Telegram Bots</span>
+                </div>
+                <div class="tool-chip">
+                    <div class="tool-icon"><i class="fa-solid fa-database"></i></div>
+                    <span>SQL &amp; Databases</span>
+                </div>
+                <div class="tool-chip">
+                    <div class="tool-icon"><i class="fa-solid fa-cubes"></i></div>
+                    <span>Blockchain</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- CONNECT SECTION -->
+        <section id="connect" class="connect-card spotlight reveal">
+            <div class="connect-content">
+                <span class="section-kicker">GET IN TOUCH</span>
+                <h2 class="connect-title">Let's start a conversation.</h2>
+                <p class="connect-desc">
+                    Whether you want to say hello, collaborate on an idea, or just share something interesting—my inbox is always open.
+                </p>
+
+                <div class="email-box">
+                    <span class="email-text" id="email-address">mail@ali.afshar.ir</span>
+                    <div class="email-actions">
+                        <button class="btn-sm" id="copy-email-btn" data-email="mail@ali.afshar.ir">
+                            <i class="fa-regular fa-copy"></i> Copy
+                        </button>
+                        <a href="mailto:mail@ali.afshar.ir" class="btn-sm btn-sm-accent">
+                            <i class="fa-regular fa-paper-plane"></i> Send Email
+                        </a>
+                    </div>
+                </div>
+
+                <div class="social-row">
+                    <a href="https://github.com/Ali0Afshar" target="_blank" rel="noopener" class="social-pill">
+                        <i class="fa-brands fa-github"></i>
+                        <span>GitHub</span>
+                    </a>
+                    <a href="https://t.me/Mega_1990" target="_blank" rel="noopener" class="social-pill">
+                        <i class="fa-brands fa-telegram"></i>
+                        <span>Telegram</span>
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <p>&copy; <span id="year"></span> Ali Afshar. Crafted with HTML, CSS &amp; Vanilla JS.</p>
+    </footer>
+
+    <!-- Toast Notification -->
+    <div class="toast" id="toast" role="status" aria-live="polite">
+        <i class="fa-solid fa-circle-check"></i>
+        <span>Email copied to clipboard!</span>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
